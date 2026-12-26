@@ -1,0 +1,110 @@
+Dt: Practice Scale
+Rp: page=A4 font_lyrics=Roman,CommonSerif/600/0.95
+Pi: : 1=C 4/4
+===
+S: 音阶
+Sp: 1=C 4/4
+N: (12)(34) (54)(32)|(12)(34) (54)(32)|(12)(34) (54)(32)| 1-00 | (12)(34) (56)(71e)|  (76)(54) (32)1 | 0000 |0000 |||
+===
+S: 三度模进
+Sp: 1=C 4/4
+Frp: n=5
+N: 1d3d2d4d|3d5d4d6d|5d7d6d1|7d213|2435|4657|61e72e|1e3e2e4e|3e5e4e6e|5e7e6e1ee|||
+===
+S: 三度模进倒扣
+Sp: 1=C 4/4
+Frp: n=5
+N: 1d3d4d2d|3d5d6d4d|5d7d16d|7d231|2453|4675|61e2e7|1e3e4e2e|3e5e6e4e|5e7e1ee6e|||
+===
+S: 四度模进
+Sp: 1=C 4/4
+Frp: n=5
+N: 0000|1d4d2d5d|3d6d4d7d|5d16d2|7d314|2536|4751e|62e73e|1e4e2e5e|3e6e4e7e|||
+===
+S: 四连音模进
+Sp: 1=C 4/4
+Frp: n=5
+N: 0000|1d2d3d4d|2d3d4d5d|3d4d5d6d|4d5d6d7d|5d6d7d1|6d7d12|7d123|
+---
+Frp: n=5
+N: 1234|2345|3456|4567|5671e|671e2e|71e2e3e|
+---
+Frp: n=5
+N: 1e2e3e4e|2e3e4e5e|3e4e5e6e|4e5e6e7e|5e6e7e1ee|||
+===
+S: 四连音模进倒
+Sp: 1=C 4/4
+Frp: n=5
+N: 0000|4d3d2d1d|5d4d3d2d|6d5d4d3d|7d6d5d4d|17d6d5d|217d6d|3217d|
+---
+Frp: n=5
+N: 4321|5432|6543|7654|1e765|2e1e76|3e2e1e7|
+---
+Frp: n=5
+N: 4e3e2e1e|5e4e3e2e|6e5e4e3e|7e6e5e4e|1ee7e6e5e|||
+===
+S: 三和弦四连音模进
+Sp: 1=C 4/4
+Frp: n=5
+N: 0000|3d1d3d5d|4d2d4d6d|5d3d5d7d|6d4d6d1|7d5d7d2|16d13|27d24|
+---
+Frp: n=5
+N: 3135|4246|5357|6461e|7572e|1e61e3e|2e72e4e|
+---
+Frp: n=5
+N: 3e1e3e5e|4e2e4e6e|5e3e5e7e|6e4e6e1ee|0000|||
+===
+S: 三连音模进
+Sp: 1=C 3/4
+Frp: n=6
+N:000|1d2d3d|2d3d4d|3d4d5d|4d5d6d|5d6d7d|6d7d1|7d12|
+---
+Frp: n=6
+N: 123|234|345|456|567|671e|71e2e|
+---
+Frp: n=6
+N: 1e2e3e|2e3e4e|3e4e5e|4e5e6e|5e6e7e|6e7e1ee|000|000|000|||
+===
+S: 三连音模进倒扣
+Sp: 1=C 3/4
+Frp: n=6
+N: 000|3d2d1d|4d3d2d|5d4d3d|6d5d4d|7d6d5d|17d6d|217d|
+---
+Frp: n=6
+N: 321|432|543|654|765|1e76|2e1e7|
+---
+Frp: n=6
+N: 3e2e1e|4e3e2e|5e4e3e|6e5e4e|7e6e5e|1ee7e6e|000|000|000|||
+===
+S: 三和弦模进
+Sp: 1=C 3/4
+Frp: n=6
+N: 1d3d5d|2d4d6d|3d5d7d|4d6d1|5d7d2|6d13|7d24|
+---
+Frp: n=6
+N: 135|246|357|461e|572e|61e3e|72e4e|
+---
+Frp: n=6
+N: 1e3e5e|2e4e6e|3e5e7e|4e6e1ee|||
+===
+S: 三和弦倒模进
+Sp: 1=C 3/4
+Frp: n=6
+N: 5d3d1d|6d4d2d|7d5d3d|16d4d|27d5d|316d|427d|
+---
+Frp: n=6
+N: 531|642|753|1e64|2e75|3e1e6|4e2e7|
+---
+Frp: n=6
+N: 5e3e1e|6e4e2e|7e5e3e|1ee6e4e|||
+===
+S: 三和弦模进倒
+Sp: 1=C 3/4
+Frp: n=6
+N: 1d5d3d|2d6d4d|3d7d5d|4d16d|5d27d|6d31|7d42|
+---
+Frp: n=6
+N: 153|264|375|41e6|52e7|63e1e|74e2e|
+---
+Frp: n=6
+N: 1e5e3e|2e6e4e|3e7e5e|4e1ee6e|||
