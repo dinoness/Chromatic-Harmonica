@@ -1,0 +1,31 @@
+Dt: 节奏练习
+P: 1=C 4/4
+Rp: page=A4 font_lyrics=Roman,CommonSerif/600/0.95
+===
+S: 基本型
+Sp: 1=C 4/4 qpm=60
+Frp: n=3
+N: (XX)(XX)((XXXX)) ((XXXX)) | (X(XX))(X(XX))(X(XX))(X(XX)) | ((XX)X) ((XX)X)((XX)X)((XX)X)|
+---
+N:(X.(X))(X.(X))(X.(X))(X.(X))| ((X)X.) ((X)X.)((X)X.)((X)X.)|{w=0.65}X.(X) X.(X)|{w=0.8} (X)X(X) (X)X(X)|
+---
+Frp: n=3
+N:  ((X)X(X)) ((X)X(X))((X)X(X))((X)X(X))|T(XXX)T(XXX)T(XXX)T(XXX)|||
+===
+S: 练习1
+Sp: 1=C 4/4 qpm=60
+Frp: n=4
+N: /{w=0.8}XXXX|X(XX)(XX)X|(X.(X))(XX)(XX)X|X.(X)(XX)(XX)|
+---
+Frp: n=3
+N: X(XX)((X)X(X))X|T(XXX)T(XXX)X-|||
+===
+S: 练习2
+Sp: 1=C 4/4 qpm=60
+Frp: n=3
+N: X(XX)T(XXX)X|T(XXX)(XX)X-|
+---
+Frp: n=3
+N: (X(XX))((XX)X)XX|(X(XX))((XXXX))(XX)X|(X(XX))((X)X(X))(XX)X|X(X0)T(XXX)X|((XXXX))((XXXX))T(XXX)X|
+---
+N: (X.(X))(XX)X-|||
