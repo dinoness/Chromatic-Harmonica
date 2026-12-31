@@ -7,10 +7,15 @@ Sp: 1=C 4/4 qpm=60
 Frp: n=3
 N: (XX)(XX)((XXXX)) ((XXXX)) | (X(XX))(X(XX))(X(XX))(X(XX)) | ((XX)X) ((XX)X)((XX)X)((XX)X)|
 ---
-N:(X.(X))(X.(X))(X.(X))(X.(X))| ((X)X.) ((X)X.)((X)X.)((X)X.)|{w=0.65}X.(X) X.(X)|{w=0.8} (X)X(X) (X)X(X)|
+N:(X.(X))(X.(X))(X.(X))(X.(X))| ((X)X.) ((X)X.)((X)X.)((X)X.)|{w=0.65}X.(X) X.(X)|{w=0.65}(X)X. (X)X.|
 ---
 Frp: n=3
-N:  ((X)X(X)) ((X)X(X))((X)X(X))((X)X(X))|T(XXX)T(XXX)T(XXX)T(XXX)|||
+N:  /{w=0.7} (X)X(X) (X)X(X)|((X)X(X)) ((X)X(X))((X)X(X))((X)X(X))|T(XXX)T(XXX)T(XXX)T(XXX)|||
+===
+S: 反拍练习
+Sp: 1=C 4/4 qpm=60
+Frp: n=4
+N: (0X)(0X)(0X)(0X)|(XX~)(XX~)(XX~)(XX~)|(XX~)(XX~)(XX)X|(0)XXX(X~) |(X)XXX(0)|X(X)XX(X)|||
 ===
 S: 练习1
 Sp: 1=C 4/4 qpm=60
